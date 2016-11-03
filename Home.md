@@ -1,8 +1,6 @@
 #Uvod in predstavitev naloge
-## sp_aplikacija
-web aplikacija za predmet spletno programiranje
-
-##**Spletna učilnica**
+## sp_aplikacija **Spletna učilnica**
+Spletna učilnica, ki bo web aplikacija za predmet spletno programiranje
 ###**Problem**
 Za projektno nalogo sem si izbral narediti novo spletno učilnico za Ladislavo in Jovota, ki bo imela implementirane naslednje funkcionalnosti:
 - dodajanje predmetov,
